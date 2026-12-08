@@ -117,10 +117,24 @@
 
 .photo-gallery__caption {
   margin: 3px 0 0;
-  color: var(--muted, #6f7178);
-  font-size: 12px;
   line-height: 1.5;
   text-align: center;
+}
+
+.photo-gallery__description {
+  margin: 0;
+  color: var(--text, #16181d);
+  font-size: 14px;
+}
+
+.photo-gallery__location {
+  margin: 0;
+  color: var(--muted, #6f7178);
+  font-size: 12px;
+}
+
+.photo-gallery__description:not([hidden]) + .photo-gallery__location {
+  margin-block-start: 3px;
 }
 
 .photo-gallery__frame + .photo-gallery__caption {

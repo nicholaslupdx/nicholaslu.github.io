@@ -17,7 +17,10 @@
 
   const frame = createElement("div", "photo-gallery__frame");
   const track = createElement("div", "photo-gallery__track");
-  const caption = createElement("p", "photo-gallery__caption");
+  const caption = createElement("div", "photo-gallery__caption");
+  const description = createElement("p", "photo-gallery__description");
+  const location = createElement("p", "photo-gallery__location");
+  caption.append(description, location);
   frame.append(track);
   gallery.append(frame, caption);
 
@@ -36,8 +39,12 @@
   });
 
   function setCaption(index) {
-    caption.textContent = photos[index].location ?? "";
-    caption.hidden = !caption.textContent;
+    const photo = photos[index];
+    description.textContent = photo.alt ?? "";
+    location.textContent = photo.location ?? "";
+    description.hidden = !description.textContent.trim();
+    location.hidden = !location.textContent.trim();
+    caption.hidden = description.hidden && location.hidden;
   }
 
   setCaption(0);

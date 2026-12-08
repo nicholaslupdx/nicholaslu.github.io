@@ -19,7 +19,7 @@ window.siteContent = {
       location: "Ann Arbor, MI",
     },
     {
-      src: "./assets/images/red_sun",
+      src: "./assets/images/red_sun.jpg",
       alt: "A crimson sun over the beautiful Detroit ...construction?",
       location: "Somewhere near Detroit, MI",
     },
@@ -29,7 +29,7 @@ window.siteContent = {
       location: "Ann Arbor, MI",
     },
     {
-      src: "./assets/images/somerset",
+      src: "./assets/images/somerset.jpg",
       alt: "A monument to mankinds achievement... or a vessel for Shake Shack?",
       location: "Troy, MI",
     },
@@ -39,7 +39,7 @@ window.siteContent = {
       location: "Casper, WY",
     },
     {
-      src: "./assets/images/pumpkin",
+      src: "./assets/images/pumpkin.jpg",
       alt: "Puuumpkin!!!",
       location: "Fenton, MI",
     },
