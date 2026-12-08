@@ -1,81 +1,80 @@
 // Paths are relative to the site root, for example "./assets/images/my-photo.jpg".
 window.siteContent = {
   portrait: {
-    src: "./assets/images/portrait-preview.jpg",
+    src: "./assets/images/portrait.jpg",
     alt: "Sample portrait from the home page reference",
     position: "center",
   },
   // Add your CV to assets, then set a path such as "./assets/nicholas-lu-cv.pdf".
-  cv: "",
+  cv: "./assets/resume.pdf",
   social: {
     github: "https://github.com/nicholaslupdx",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/nicholas-lu-um/",
   },
   // Add photos in display order. Location is shown under the active slide.
   gallery: [
     {
-      src: "./assets/images/cascade-pass-preview.jpg",
-      alt: "A hiker on a trail in front of forested mountain ridges",
-      location: "Cascade Pass, WA",
+      src: "./assets/images/tart.jpg",
+      alt: "A delectable dessert",
+      location: "Ann Arbor, MI",
     },
     {
-      // Jeff Hollett, public domain: https://commons.wikimedia.org/wiki/File:Sahale_Arm_(42110743460).jpg
-      src: "./assets/images/sahale-arm.jpg",
-      alt: "Snow-streaked peaks surrounding a rocky alpine valley",
-      location: "Sahale Arm, WA",
+      src: "./assets/images/red_sun",
+      alt: "A crimson sun over the beautiful Detroit ...construction?",
+      location: "Somewhere near Detroit, MI",
     },
     {
-      // adrian, CC0: https://commons.wikimedia.org/wiki/File:Olympic_National_Park_(Unsplash).jpg
-      src: "./assets/images/hurricane-ridge.jpg",
-      alt: "A winding path through a misty evergreen forest",
-      location: "Hurricane Ridge, WA",
+      src: "./assets/images/texas_roadhouse.jpg",
+      alt: "Mmm... steak... (Can you tell I like food?)",
+      location: "Ann Arbor, MI",
     },
     {
-      // National Park Service, public domain: https://commons.wikimedia.org/wiki/File:Mount_Rainier_from_Spray_Park_(539e94e6-3b45-4491-bbab-e9b3959571a8).JPG
-      src: "./assets/images/spray-park.jpg",
-      alt: "Mount Rainier above evergreens and a wildflower meadow",
-      location: "Spray Park, WA",
+      src: "./assets/images/somerset",
+      alt: "A monument to mankinds achievement... or a vessel for Shake Shack?",
+      location: "Troy, MI",
     },
     {
-      // Danielle Archuleta / NPS, public domain: https://commons.wikimedia.org/wiki/File:Bluffs_visitor_walking_sunset_ruby_beach_coast_d_archuleta_march_04_2015_(17371583691).jpg
-      src: "./assets/images/ruby-beach.jpg",
-      alt: "A person crossing a beach beneath a steep coastal bluff",
-      location: "Ruby Beach, WA",
+      src: "./assets/images/trophy.jpg",
+      alt: "Many of these pictures are unserious, but winning the American Solar Challenge is one of the happiest momements of my life. Solar car changed my life.",
+      location: "Casper, WY",
     },
+    {
+      src: "./assets/images/pumpkin",
+      alt: "Puuumpkin!!!",
+      location: "Fenton, MI",
+    },
+    {
+      src: "./assets/images/seattle.jpg",
+      alt: "Pike Place Market, home of flying fish!",
+      location: "Seattle, WA",
+    },
+    
   ],
   // Duplicate a project to add a row. Details appear when the row is opened.
   // Optional links: [{ label: "Source code", href: "https://github.com/..." }]
   projects: [
     {
       year: "2026",
-      title: "Integrated Robotic Actuator",
-      summary: "High-torque actuator design, torque sensing trade studies, and motor control firmware.",
+      title: "Custom Torque Sensor - Schaeffler",
+      summary: "Researched and developed a novel torque sensor for strainwave actuators",
       details: [
-        "This project brings together the mechanical design of a high-torque actuator, a comparison of ways to measure torque, and the firmware that controls its motor.",
+        "Over my summer internship at the Schaeffler Group in Troy, MI, I researched methods to accomplish torque sensing without an explicit strain-gauge sensor. I characterized actuators and created mathematical models to derive torque from various proxy signals. Work was packaged as a low-latency task that can be run in the background and not interfere with high-speed controls.",
+      ],
+    },
+    {
+      year: "2026",
+      title: "SMT R10K Processor",
+      summary: "SystemVerilog OoO R10K core that supports 2 concurrent threads",
+      details: [
+        "Designed an OoO R10K core for RISC-V. Core had many advanced features including dual thread support, speculative load store queues, tournament branch prediction, and non-blocking caches.",
       ],
     },
     {
       year: "2025",
-      title: "Out-of-Order Processor Pipeline",
-      summary: "SystemVerilog pipelined CPU architecture with micro-op queues and branch prediction.",
+      title: "Tamagotchi Battler",
+      summary: "Pocket sized Pokemon-like friend!",
       details: [
-        "A CPU pipeline built in SystemVerilog that queues micro-operations for out-of-order execution and predicts branches to keep instructions flowing.",
-      ],
-    },
-    {
-      year: "2025",
-      title: "Bipedal Locomotion Controller",
-      summary: "Reinforcement learning walking policies and C++ hardware abstraction for humanoid robots.",
-      details: [
-        "The controller pairs a walking policy trained with reinforcement learning with a C++ layer for communicating with the robot hardware.",
-      ],
-    },
-    {
-      year: "2024",
-      title: "Actuator Test Bench Pipeline",
-      summary: "Automated Python data synchronization and torque characterization tooling.",
-      details: [
-        "Python tooling aligns data recorded during actuator tests so the synchronized measurements can be used to characterize torque.",
+        "Created a pocket-sized console that allows the user to play with their own Tamagotchi-style friend. Creature can grow as user walks, responds to external temperature, and can battle other consoles over bluetooth! Due to extremely small flash on the MCU we streamed in all visual/audio assets using DMA over SPI.",
       ],
     },
   ],
