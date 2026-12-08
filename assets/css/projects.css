@@ -1,0 +1,119 @@
+.projects-heading {
+  margin: 0 0 8px;
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+.projects-description {
+  margin: 0;
+  color: var(--muted, #515867);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.project-list {
+  --year-column: 101px;
+  margin-block-start: 38px;
+  border-block-start: 1px solid var(--line, #e2e2e5);
+}
+
+.project-list:empty {
+  display: none;
+}
+
+.project {
+  border-block-end: 1px solid var(--line, #e2e2e5);
+}
+
+.project-summary {
+  display: grid;
+  grid-template-columns: var(--year-column) minmax(0, 1fr) 16px;
+  align-items: baseline;
+  box-sizing: border-box;
+  min-block-size: 85px;
+  padding-block: 20px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.project-summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-summary:focus-visible {
+  outline-offset: -3px;
+  border-radius: 3px;
+}
+
+.project-year {
+  color: var(--muted, #515867);
+  font-family: var(--mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 12px;
+}
+
+.project-copy {
+  max-inline-size: 620px;
+  padding-inline-end: 12px;
+  color: var(--text, #131827);
+  font-size: 14px;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+}
+
+.project-copy strong {
+  font-weight: 650;
+}
+
+.project-chevron {
+  align-self: center;
+  justify-self: center;
+  width: 7px;
+  height: 7px;
+  margin-block-start: -4px;
+  border-inline-end: 1.4px solid currentColor;
+  border-block-end: 1.4px solid currentColor;
+  color: var(--muted, #515867);
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+}
+
+.project[open] .project-chevron {
+  margin-block-start: 4px;
+  transform: rotate(-135deg);
+}
+
+.project-details {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  max-inline-size: 620px;
+  margin-inline-start: var(--year-column);
+  padding: 0 16px 22px 0;
+  color: var(--muted, #515867);
+  font-size: 14px;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+}
+
+.project-details p {
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .project-list {
+    --year-column: 48px;
+    margin-block-start: 28px;
+  }
+
+  .project-summary {
+    min-block-size: 0;
+    padding-block: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-chevron {
+    transition: none;
+  }
+}

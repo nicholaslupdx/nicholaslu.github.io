@@ -1,0 +1,147 @@
+.photo-gallery {
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.photo-gallery__frame {
+  position: relative;
+}
+
+.photo-gallery__track {
+  position: relative;
+  display: flex;
+  aspect-ratio: 675 / 698;
+  overflow: auto hidden;
+  border-radius: 10px;
+  background: #e8e8e5;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.photo-gallery__track::-webkit-scrollbar {
+  display: none;
+}
+
+.photo-gallery__slide {
+  flex: 0 0 100%;
+  min-inline-size: 0;
+  scroll-snap-align: start;
+}
+
+.photo-gallery__image {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.photo-gallery__arrow,
+.photo-gallery__dot {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+}
+
+.photo-gallery__arrow {
+  position: absolute;
+  inset-block-start: 50%;
+  inline-size: 29px;
+  block-size: 29px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.84);
+  color: #60646a;
+  transform: translateY(-50%);
+}
+
+.photo-gallery__arrow::before {
+  inline-size: 8px;
+  block-size: 8px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  content: "";
+}
+
+.photo-gallery__arrow:hover {
+  background: #fff;
+  color: var(--text, #16181d);
+}
+
+.photo-gallery__arrow--previous {
+  inset-inline-start: 11px;
+}
+
+.photo-gallery__arrow--previous::before {
+  transform: translateX(1.5px) rotate(135deg);
+}
+
+.photo-gallery__arrow--next {
+  inset-inline-end: 11px;
+}
+
+.photo-gallery__arrow--next::before {
+  transform: translateX(-1.5px) rotate(-45deg);
+}
+
+.photo-gallery__pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-block-start: 6px;
+}
+
+.photo-gallery__dot {
+  inline-size: 14px;
+  block-size: 24px;
+  border-radius: 8px;
+  background: transparent;
+}
+
+.photo-gallery__dot::before {
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: #d6d6d6;
+  content: "";
+}
+
+.photo-gallery__dot:hover::before {
+  background: #909096;
+}
+
+.photo-gallery__dot[aria-current="true"]::before {
+  background: var(--text, #16181d);
+}
+
+.photo-gallery__caption {
+  margin: 3px 0 0;
+  color: var(--muted, #6f7178);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.photo-gallery__frame + .photo-gallery__caption {
+  margin-block-start: 10px;
+}
+
+.photo-gallery :focus-visible {
+  outline: 2px solid var(--text, #16181d);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .photo-gallery__arrow::after {
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    content: "";
+  }
+
+  .photo-gallery__dot {
+    inline-size: 24px;
+    block-size: 32px;
+  }
+}
