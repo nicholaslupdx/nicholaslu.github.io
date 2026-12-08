@@ -56,7 +56,7 @@ window.siteContent = {
     {
       year: "2026",
       title: "Custom Torque Sensor - Schaeffler",
-      summary: "Researched and developed a novel torque sensor for strainwave actuators",
+      summary: "Novel Torque Sensor for Strainwave Actuators",
       details: [
         "Over my summer internship at the Schaeffler Group in Troy, MI, I researched methods to accomplish torque sensing without an explicit strain-gauge sensor. I characterized actuators and created mathematical models to derive torque from various proxy signals. Work was packaged as a low-latency task that can be run in the background and not interfere with high-speed controls.",
       ],
